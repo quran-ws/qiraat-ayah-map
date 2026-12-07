@@ -4,9 +4,6 @@
 
 **Mappings across the six canonical ayah-counting systems, including numbering differences, splits, and merges.**
 
-<a href="https://quran.ws/blocks/qiraat-ayah-map"><img alt="See it work" src="https://img.shields.io/badge/See_it_work-15705D?style=for-the-badge&labelColor=102F29"></a>
-<a href="https://quran.ws/docs/reference/qiraat-ayah-map"><img alt="Documentation" src="https://img.shields.io/badge/Documentation-102F29?style=for-the-badge&labelColor=102F29"></a>
-
 </div>
 
 Use it when building for a riwayah other than Hafs and you need to connect its ayahs to Tafsir, translations, recitations, or other resources indexed by Hafs numbering, or whenever you need to convert between ayah-counting systems.
@@ -25,20 +22,6 @@ Use it when building for a riwayah other than Hafs and you need to connect its a
 ```sh
 # not published yet — read data/*.json, or `npm run generate` to build dist/
 ```
-
-## Where the documentation is
-
-Everything about using it lives on the site. This repository is the source.
-
-| | |
-|---|---|
-| **Overview and demo** | [quran.ws/blocks/qiraat-ayah-map](https://quran.ws/blocks/qiraat-ayah-map) |
-| **Reference** | [quran.ws/docs/reference/qiraat-ayah-map](https://quran.ws/docs/reference/qiraat-ayah-map) |
-| **The method** | [quran.ws/docs/reference/qiraat-ayah-map/method](https://quran.ws/docs/reference/qiraat-ayah-map/method) |
-| **The source files** | [quran.ws/docs/reference/qiraat-ayah-map/source-files](https://quran.ws/docs/reference/qiraat-ayah-map/source-files) |
-| **Map ayah references between counts** | [quran.ws/docs/build/map-ayah-references](https://quran.ws/docs/build/map-ayah-references) |
-| **Support multiple riwayat** | [quran.ws/docs/build/multiple-riwayat](https://quran.ws/docs/build/multiple-riwayat) |
-| **Licensing in full** | [quran.ws/docs/reference/licensing](https://quran.ws/docs/reference/licensing) |
 
 ## What is in here
 
