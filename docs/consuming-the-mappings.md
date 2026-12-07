@@ -4,8 +4,6 @@ Four things about `dist/mappings/**` that code gets wrong, with the entries that
 prove each one. Every number and every JSON object below was read out of a fresh
 `npm run generate` and can be reproduced with the command beside it.
 
-The reference for every file and field is on the site —
-[quran.ws/docs/reference/qiraat-ayah-map](https://quran.ws/docs/reference/qiraat-ayah-map).
 This page is only the traps, and it lives here because a consumer who clones the
 repository to build `dist/` should not have to be online to find them.
 

@@ -203,8 +203,6 @@ Rules:
 - `counted_by` names the counting madhhabs that count that point as a ra's ayah
 - ordinary undisputed Kufan ends are implicit and omitted
 
-See the schema doc at `https://quran.ws/docs/reference/qiraat-ayah-map/source-files/` for the full schema contract.
-
 ## Word-level compatibility format
 
 `dist/differences.json` is generated from `data/book-boundary-primitives.json` and uses items like this:
@@ -282,8 +280,3 @@ The intended direction is:
 `uncited` → `secondary_only` / `primary_cited` → `primary_cited_and_reviewed`
 
 When sources conflict or remain unclear, use `disputed` or `unresolved` instead of forcing a premature conclusion.
-
-See also:
-
-- `https://quran.ws/docs/reference/qiraat-ayah-map/method/` — the editorial method, the evidence tiers, and what each documentation state means
-- `https://quran.ws/docs/reference/qiraat-ayah-map/source-files/` — the file contracts, and where the transcribed witnesses live
