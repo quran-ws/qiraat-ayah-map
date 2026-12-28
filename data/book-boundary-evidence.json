@@ -1,5 +1,5 @@
 {
-  "_version": "0.1.0",
+  "_version": "0.1.1",
   "_description": "Canonical scholar-facing evidence sidecar for book-boundary-primitives.json. Each record tracks the citation and review state of one disputed ayah-boundary claim.",
   "_paired_primitive_file": "book-boundary-primitives.json",
   "_counting_system_order": [
