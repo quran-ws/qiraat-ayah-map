@@ -1,7 +1,7 @@
 {
   "name": "@quran.ws/qiraat-ayah-map",
-  "version": "0.1.0",
-  "description": "Open dataset linking Quran ayah numbers across the six counting madhhabs used by the ten Qiraat.",
+  "version": "0.1.1",
+  "description": "Quran ayah mapping as JSON: convert ayah numbers from Hafs to Warsh, Qalun, Al-Duri and the other riwayahs of the ten qiraat, and back.",
   "publishConfig": {
     "access": "public"
   },
@@ -24,14 +24,30 @@
     "quran",
     "qiraat",
     "ayah",
-    "mapping",
+    "ayah-mapping",
+    "ayah-numbers",
+    "verse-mapping",
+    "verse-numbers",
+    "riwayah",
+    "hafs",
+    "warsh",
+    "qalun",
+    "duri",
+    "qur'an",
+    "koran",
+    "json",
     "dataset",
-    "islamic",
-    "open-data"
+    "open-data",
+    "islam",
+    "islamic"
   ],
   "license": "MIT",
+  "homepage": "https://github.com/quran-ws/qiraat-ayah-map#readme",
+  "bugs": {
+    "url": "https://github.com/quran-ws/qiraat-ayah-map/issues"
+  },
   "repository": {
     "type": "git",
-    "url": "https://github.com/quran-ws/qiraat-ayah-map.git"
+    "url": "git+https://github.com/quran-ws/qiraat-ayah-map.git"
   }
 }
