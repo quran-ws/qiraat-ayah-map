@@ -107,7 +107,7 @@
   ],
   "_fields_of_printings": {
     "id": "the muṣḥaf id of quran-text and of the other Quran.ws projects: riwāyah, publisher, year",
-    "year_hijri": "the year of the printing; data/mushafs.json in quran-text says what each year rests on",
+    "year_hijri": "the year in the id, which identifies the printing; data/mushafs.json in quran-text says what each year rests on",
     "distance_to_systems": "how many āyah ends differ between this printing and each system; 0 is an exact match",
     "ayah_ends_from": "print: read from this printed muṣḥaf, or held against its pages. package: taken from the text package of the riwāyah"
   },
