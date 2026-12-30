@@ -423,6 +423,23 @@ for (const edition of printedEditions.editions) {
   assert(edition.distance_to_printed_system <= edition.distance_to_system_associated_with_qari, `printed-editions.json: "${edition.id}" is nearer the system it prints than the system attributed to its qāriʾ`);
 }
 
+// The printed muṣḥafs by the ids the other Quran.ws projects use. One rāwī can have several.
+const seenPrintingIds = new Set();
+for (const printing of printedEditions.printings) {
+  const at = `printed-editions.json: printing "${printing.id}"`;
+  assert(!seenPrintingIds.has(printing.id), `${at} is unique`);
+  seenPrintingIds.add(printing.id);
+  const riwayah = printing.rawi === 'shuba' ? 'shubah' : printing.rawi;
+  assert(printing.id === `${riwayah}-${printing.publisher}-${printing.year_hijri}`, `${at} is named by riwāyah, publisher and year`);
+  const owner = allRawis.find(item => item.rawiSlug === printing.rawi);
+  assert(owner !== undefined && owner.qiraaSlug === printing.qiraa, `${at} puts its rawi under the right qiraa`);
+  const distances = printing.distance_to_systems;
+  assert(JSON.stringify(Object.keys(distances).sort()) === JSON.stringify([...systemIds].sort()), `${at} is measured against all six systems`);
+  assert(Object.values(distances).every(distance => distance >= distances[printing.counting_system_printed]), `${at} is nearest the system it prints`);
+  assert(Number.isInteger(printing.ayah_count) && ['print', 'package'].includes(printing.ayah_ends_from), `${at} has a count and says where its āyah ends come from`);
+  assert(printing.differs_from_association === (printing.counting_system_printed !== qiraat[printing.qiraa].counting_system_associated_with_qari), `${at} compares itself with the attributed system`);
+}
+
 // The worked example. Abū ʿAmr is attributed Baṣrī; both of his measured
 // printings carry First Madani. If this ever stops being true in the data, the
 // two fields have collapsed back into one.

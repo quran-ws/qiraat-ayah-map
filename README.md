@@ -79,6 +79,7 @@ of ʿadd al-āy a qāriʾ is associated with. `data/printed-editions.json` carri
 carries. Abū ʿAmr is attributed the Baṣrī count; both King Fahd Complex muṣḥafs
 of his rāwīs measure onto the First Madinan count. Both facts are true, and a
 join that reads one as the other gets a contradiction, so the two never share a
-field. See [CONTRIBUTING.md](CONTRIBUTING.md#two-counting-fields-and-which-one-to-join-on).
+field. Its `printings` list gives the count of each printed muṣḥaf by id, such as
+`duri-kfgqpc-1436` (6,217) and `duri-kfgqpc-1443` (6,218). See [CONTRIBUTING.md](CONTRIBUTING.md#two-counting-fields-and-which-one-to-join-on).
 
 Issues and pull requests are welcome here. Everything that is not about *changing* this repository is on the site.

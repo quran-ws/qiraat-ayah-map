@@ -104,5 +104,145 @@
       "source_package": "UthmanicBazzi-v-3.0.zip",
       "release_year": 2026
     }
+  ],
+  "_fields_of_printings": {
+    "id": "the muṣḥaf id of quran-text and of the other Quran.ws projects: riwāyah, publisher, year",
+    "year_hijri": "the year of the printing; data/mushafs.json in quran-text says what each year rests on",
+    "distance_to_systems": "how many āyah ends differ between this printing and each system; 0 is an exact match",
+    "ayah_ends_from": "print: read from this printed muṣḥaf, or held against its pages. package: taken from the text package of the riwāyah"
+  },
+  "_printings_measured_by": {
+    "repository": "https://github.com/quran-ws/quran-text",
+    "release": "v1.0.0",
+    "file": "https://cdn.quran.ws/text/v1.0.0/layers/<id>.json",
+    "method": "The same comparison as for `editions`, over the āyah ends of each printing."
+  },
+  "printings": [
+    {
+      "id": "duri-kfgqpc-1429",
+      "name_en": "Madinah muṣḥaf, Dūrī, 1429H",
+      "name_ar": "مصحف المدينة النبوية برواية الدوري، 1429",
+      "rawi": "duri",
+      "qiraa": "abu-amr",
+      "publisher": "kfgqpc",
+      "year_hijri": 1429,
+      "ayah_count": 6218,
+      "counting_system_printed": "madani-first",
+      "distance_to_systems": { "madani-first": 1, "madani-last": 56, "makki": 37, "basri": 98, "dimashqi": 108, "kufi": 134 },
+      "differs_from_association": true,
+      "ayah_ends_from": "print"
+    },
+    {
+      "id": "duri-kfgqpc-1436",
+      "name_en": "Madinah muṣḥaf, Dūrī, 1436H",
+      "name_ar": "مصحف المدينة النبوية برواية الدوري، 1436",
+      "rawi": "duri",
+      "qiraa": "abu-amr",
+      "publisher": "kfgqpc",
+      "year_hijri": 1436,
+      "ayah_count": 6217,
+      "counting_system_printed": "madani-first",
+      "distance_to_systems": { "madani-first": 0, "madani-last": 57, "makki": 38, "basri": 97, "dimashqi": 107, "kufi": 133 },
+      "differs_from_association": true,
+      "ayah_ends_from": "print"
+    },
+    {
+      "id": "duri-kfgqpc-1443",
+      "name_en": "Madinah muṣḥaf, Dūrī, 1443H",
+      "name_ar": "مصحف المدينة النبوية برواية الدوري، 1443",
+      "rawi": "duri",
+      "qiraa": "abu-amr",
+      "publisher": "kfgqpc",
+      "year_hijri": 1443,
+      "ayah_count": 6218,
+      "counting_system_printed": "madani-first",
+      "distance_to_systems": { "madani-first": 1, "madani-last": 56, "makki": 37, "basri": 98, "dimashqi": 108, "kufi": 134 },
+      "differs_from_association": true,
+      "ayah_ends_from": "print"
+    },
+    {
+      "id": "hafs-kfgqpc-1405",
+      "name_en": "Madinah muṣḥaf, Ḥafṣ, 1405H",
+      "name_ar": "مصحف المدينة النبوية برواية حفص، 1405",
+      "rawi": "hafs",
+      "qiraa": "asim",
+      "publisher": "kfgqpc",
+      "year_hijri": 1405,
+      "ayah_count": 6236,
+      "counting_system_printed": "kufi",
+      "distance_to_systems": { "madani-first": 133, "madani-last": 140, "makki": 149, "basri": 128, "dimashqi": 140, "kufi": 0 },
+      "differs_from_association": false,
+      "ayah_ends_from": "package"
+    },
+    {
+      "id": "hafs-kfgqpc-1441",
+      "name_en": "Madinah muṣḥaf, Ḥafṣ, 1441H",
+      "name_ar": "مصحف المدينة النبوية برواية حفص، 1441",
+      "rawi": "hafs",
+      "qiraa": "asim",
+      "publisher": "kfgqpc",
+      "year_hijri": 1441,
+      "ayah_count": 6236,
+      "counting_system_printed": "kufi",
+      "distance_to_systems": { "madani-first": 133, "madani-last": 140, "makki": 149, "basri": 128, "dimashqi": 140, "kufi": 0 },
+      "differs_from_association": false,
+      "ayah_ends_from": "print"
+    },
+    {
+      "id": "qalun-kfgqpc-1443",
+      "name_en": "Madinah muṣḥaf, Qālūn, 1443H",
+      "name_ar": "مصحف المدينة النبوية برواية قالون، 1443",
+      "rawi": "qalun",
+      "qiraa": "nafi",
+      "publisher": "kfgqpc",
+      "year_hijri": 1443,
+      "ayah_count": 6214,
+      "counting_system_printed": "madani-last",
+      "distance_to_systems": { "madani-first": 57, "madani-last": 0, "makki": 47, "basri": 100, "dimashqi": 108, "kufi": 140 },
+      "differs_from_association": false,
+      "ayah_ends_from": "print"
+    },
+    {
+      "id": "shubah-kfgqpc-1443",
+      "name_en": "Madinah muṣḥaf, Shuʿbah, 1443H",
+      "name_ar": "مصحف المدينة النبوية برواية شعبة، 1443",
+      "rawi": "shuba",
+      "qiraa": "asim",
+      "publisher": "kfgqpc",
+      "year_hijri": 1443,
+      "ayah_count": 6236,
+      "counting_system_printed": "kufi",
+      "distance_to_systems": { "madani-first": 133, "madani-last": 140, "makki": 149, "basri": 128, "dimashqi": 140, "kufi": 0 },
+      "differs_from_association": false,
+      "ayah_ends_from": "print"
+    },
+    {
+      "id": "susi-kfgqpc-1437",
+      "name_en": "Madinah muṣḥaf, Sūsī, 1437H",
+      "name_ar": "مصحف المدينة النبوية برواية السوسي، 1437",
+      "rawi": "susi",
+      "qiraa": "abu-amr",
+      "publisher": "kfgqpc",
+      "year_hijri": 1437,
+      "ayah_count": 6217,
+      "counting_system_printed": "madani-first",
+      "distance_to_systems": { "madani-first": 0, "madani-last": 57, "makki": 38, "basri": 97, "dimashqi": 107, "kufi": 133 },
+      "differs_from_association": true,
+      "ayah_ends_from": "print"
+    },
+    {
+      "id": "warsh-kfgqpc-1442",
+      "name_en": "Madinah muṣḥaf, Warsh, 1442H",
+      "name_ar": "مصحف المدينة النبوية برواية ورش، 1442",
+      "rawi": "warsh",
+      "qiraa": "nafi",
+      "publisher": "kfgqpc",
+      "year_hijri": 1442,
+      "ayah_count": 6214,
+      "counting_system_printed": "madani-last",
+      "distance_to_systems": { "madani-first": 57, "madani-last": 0, "makki": 47, "basri": 100, "dimashqi": 108, "kufi": 140 },
+      "differs_from_association": false,
+      "ayah_ends_from": "print"
+    }
   ]
 }
