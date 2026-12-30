@@ -78,7 +78,7 @@
       "ayah_count": 6217,
       "source_package": "UthmanicDouri_V20.zip",
       "release_year": 2022,
-      "note": "Measured against the 2022 package. KFGQPC has published a later official release of this muṣḥaf, and this repository's Dūrī entry has not yet been measured against it, so counting_system_printed, distance_to_printed_system and ayah_count here all describe the 2022 printing only. Printings of this muṣḥaf are known to disagree with each other about al-Mulk 67:9, so a later release can legitimately carry a different āyah count."
+      "note": "Measured against the 2022 package. Its āyāt are those of the 1436 AH printing, all 6,217 of them. KFGQPC's 1429 AH and 1443 AH printings carry 6,218 on their pages: they end an āyah after «نذير» in al-Mulk 67:9, and the 1436 AH printing does not. quran-text publishes the three printings as duri-kfgqpc-1429, duri-kfgqpc-1436 and duri-kfgqpc-1443. counting_system_printed, distance_to_printed_system and ayah_count here describe the package only."
     },
     {
       "id": "kfgqpc-susi-v3.0",
