@@ -113,8 +113,8 @@
   },
   "_printings_measured_by": {
     "repository": "https://github.com/quran-ws/quran-text",
-    "release": "v1.0.0",
-    "file": "https://cdn.quran.ws/text/v1.0.0/layers/<id>.json",
+    "release": "v1.0.1",
+    "file": "https://cdn.quran.ws/text/v1.0.1/layers/<id>.json",
     "method": "The same comparison as for `editions`, over the āyah ends of each printing."
   },
   "printings": [
